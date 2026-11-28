@@ -1,6 +1,0 @@
-Mã ALUControl	Phép toán	Chức năng
-00	ADD	A + B
-01	SUB	A - B
-10	AND	A AND B
-11	OR	A OR B
-
