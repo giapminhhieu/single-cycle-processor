@@ -7,7 +7,7 @@ This project was developed as the final term project for **Digital Design and Mi
 ![Language](https://img.shields.io/badge/Language-SystemVerilog-blue)
 ![EDA Tool](https://img.shields.io/badge/EDA-Intel%20Quartus%20Prime-0071C5)
 ![Target FPGA](https://img.shields.io/badge/FPGA-Intel%20MAX%2010%20(10M50DAF484C7G)-green)
-![Simulation](https://img.shields.io/badge/Simulation-ModelSim_Altera)
+![Simulation](https://img.shields.io/badge/Simulation-ModelSim_Altera-orange)
 
 ---
 
